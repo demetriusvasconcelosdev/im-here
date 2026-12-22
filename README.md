@@ -15,3 +15,15 @@ The native screen in src/ui consumes attendance rules from src/domain. The state
 ## Verification
 
 Run `node --test tests/*.mjs` on Node 24 and `npm run check`.
+
+<!-- fluxo -->
+## Fluxo da aplicação
+
+Informe o nome de um participante e confirme a presença. A lista passa a permitir a remoção do registro.
+
+_Capturas da interface com React Native Web. Recursos nativos do dispositivo não foram exercitados._
+
+| Campo de participante | Presença confirmada |
+| --- | --- |
+| <img src="docs/fluxo/1.png" width="310" alt="Campo de participante"> | <img src="docs/fluxo/2.png" width="310" alt="Presença confirmada"> |
+<!-- /fluxo -->
