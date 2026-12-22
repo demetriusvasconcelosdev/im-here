@@ -19,11 +19,11 @@ Run `node --test tests/*.mjs` on Node 24 and `npm run check`.
 <!-- fluxo -->
 ## Fluxo da aplicação
 
-Informe o nome de um participante e confirme a presença. A lista passa a permitir a remoção do registro.
+Informe o nome e confirme a presença. Adicione uma segunda pessoa e confira a contagem e os controles de remoção individuais.
 
-_Capturas da interface com React Native Web. Recursos nativos do dispositivo não foram exercitados._
+_Interface executada localmente com React Native Web. A captura não inclui recursos nativos, como notificações e alertas do sistema._
 
-| Campo de participante | Presença confirmada |
-| --- | --- |
-| <img src="docs/fluxo/1.png" width="310" alt="Campo de participante"> | <img src="docs/fluxo/2.png" width="310" alt="Presença confirmada"> |
+| Sem participantes | Primeira presença | Duas presenças |
+| --- | --- | --- |
+| <img src="docs/fluxo/1.png" width="310" alt="Sem participantes"> | <img src="docs/fluxo/2.png" width="310" alt="Primeira presença"> | <img src="docs/fluxo/3.png" width="310" alt="Duas presenças"> |
 <!-- /fluxo -->
